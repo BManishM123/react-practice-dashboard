@@ -1,3 +1,37 @@
+# React Practice Dashboard
+
+A responsive React application containing a collection
+of small projects created to practice React concepts.
+
+## Technologies
+
+- React
+- Vite
+- JavaScript
+- Bootstrap
+- React Router
+- REST APIs
+
+## Projects
+
+1. Counter App
+2. Todo App
+3. User Directory
+4. Weather Dashboard
+5. Product Explorer
+
+## Concepts Covered
+
+- JSX
+- Components
+- Props
+- State
+- Hooks
+- Forms
+- Routing
+- API Integration
+- Responsive Design
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
