@@ -22,7 +22,7 @@ function Home() {
           <div className="mt-4">
 
             <a
-              href="#projects"
+              href="projects/counter"
               className="btn btn-primary me-2"
             >
               Explore Projects

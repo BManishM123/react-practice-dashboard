@@ -27,6 +27,7 @@ function Todo() {
     setTasks(
       tasks.filter(task => task.id !== id)
     );
+   
   };
 
   return (
